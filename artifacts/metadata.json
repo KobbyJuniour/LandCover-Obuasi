@@ -1,0 +1,29 @@
+{
+    "num_classes": 5,
+    "class_names": [
+        "Water",
+        "Trees",
+        "Crops",
+        "Built Area",
+        "Bareground"
+    ],
+    "config": {
+        "input_dim": 12,
+        "hidden_dim": 64,
+        "dropout": 0.3,
+        "lr": 0.01,
+        "weight_decay": 0.0005,
+        "patience": 15,
+        "use_graphsmote": true,
+        "smote_params": {
+            "k": 3,
+            "alpha": 0.3,
+            "beta": 0.2,
+            "max_samples_per_class": 10000
+        },
+        "num_classes": 5,
+        "inference_only": false,
+        "loss_type": "cross_entropy",
+        "loss_params": null
+    }
+}
