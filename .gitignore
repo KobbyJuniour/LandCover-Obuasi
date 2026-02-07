@@ -1,0 +1,13 @@
+data/
+.git/
+.ipynb_checkpoints/
+output/
+results/
+runs/
+band_summary.csv
+*.tif
+*.geojson
+__pycache__/
+.gitignore
+*.rar
+artifacts/
